@@ -2,16 +2,16 @@
 set -e
 cd "$(dirname "$0")"
 
-APP="build/PowerWall.app"
+APP="build/GlepPaper.app"
 MACOS="$APP/Contents/MacOS"
 RESOURCES="$APP/Contents/Resources"
-BINARY="PowerWall"
+BINARY="GlepPaper"
 SDK="/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk"
 SWIFT="/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc"
 
 rm -rf build
 mkdir -p "$MACOS" "$RESOURCES"
-cp PowerWall.icns "$RESOURCES/PowerWall.icns"
+cp PowerWall.icns "$RESOURCES/GlepPaper.icns"
 
 $SWIFT \
   Sources/main.swift \
@@ -20,7 +20,9 @@ $SWIFT \
   Sources/WallpaperManager.swift \
   Sources/Prefs.swift \
   Sources/Localization.swift \
+  Sources/AuthManager.swift \
   Sources/UpdateChecker.swift \
+  Sources/LoginWindow.swift \
   Sources/SettingsWindow.swift \
   Sources/OnboardingWindow.swift \
   Sources/AppDelegate.swift \
@@ -39,16 +41,26 @@ cat > "$APP/Contents/Info.plist" << 'PLIST'
 <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
 <plist version="1.0">
 <dict>
-    <key>CFBundleName</key><string>PowerWall</string>
-    <key>CFBundleDisplayName</key><string>PowerWall</string>
-    <key>CFBundleIdentifier</key><string>com.powerwall.app</string>
-    <key>CFBundleExecutable</key><string>PowerWall</string>
-    <key>CFBundleIconFile</key><string>PowerWall</string>
+    <key>CFBundleName</key><string>GlepPaper</string>
+    <key>CFBundleDisplayName</key><string>GlepPaper</string>
+    <key>CFBundleIdentifier</key><string>com.gleppaper.app</string>
+    <key>CFBundleExecutable</key><string>GlepPaper</string>
+    <key>CFBundleIconFile</key><string>GlepPaper</string>
     <key>CFBundlePackageType</key><string>APPL</string>
     <key>CFBundleShortVersionString</key><string>1.0</string>
     <key>LSUIElement</key><true/>
     <key>NSHighResolutionCapable</key><true/>
     <key>LSMinimumSystemVersion</key><string>14.0</string>
+    <key>CFBundleURLTypes</key>
+    <array>
+        <dict>
+            <key>CFBundleURLName</key><string>GlepPaper Auth</string>
+            <key>CFBundleURLSchemes</key>
+            <array>
+                <string>gleppaper</string>
+            </array>
+        </dict>
+    </array>
 </dict>
 </plist>
 PLIST
