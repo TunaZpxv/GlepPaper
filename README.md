@@ -128,9 +128,6 @@ PowerWall makes no network connections and collects no data. Everything runs loc
 **Verify the download**
 
 - SHA-256: `f84ff7e7605e6265b895349fbbeb4b7616116d359fec5da7118eee5ea3c57100`
-- [VirusTotal scan report](https://www.virustotal.com/gui/file/f84ff7e7605e6265b895349fbbeb4b7616116d359fec5da7118eee5ea3c57100)
-
-PowerWall is not yet code-signed, so a few antivirus engines may flag unsigned apps. The source is fully open — you can read it or build it yourself.
 
 To check the hash yourself:
 
