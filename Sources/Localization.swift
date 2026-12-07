@@ -90,6 +90,11 @@ enum LocalKey {
     case welcomeStart
     case welcomeLater
 
+    // Update
+    case updateAvailable
+    case updateInstall
+    case updateLater
+
     var en: String {
         switch self {
         case .appTagline:           return "Power-aware\nwallpaper"
@@ -136,6 +141,9 @@ enum LocalKey {
         case .welcomeBody:          return "PowerWall is running in your menu bar.\nWould you like to set up your wallpapers now?"
         case .welcomeStart:         return "Open Settings"
         case .welcomeLater:         return "Later"
+        case .updateAvailable:      return "Update Available"
+        case .updateInstall:        return "Install Update…"
+        case .updateLater:          return "Later"
         }
     }
 
@@ -185,6 +193,9 @@ enum LocalKey {
         case .welcomeBody:          return "PowerWall menü çubuğunda çalışıyor.\nŞimdi duvar kağıtlarını ayarlamak ister misiniz?"
         case .welcomeStart:         return "Ayarları Aç"
         case .welcomeLater:         return "Sonra"
+        case .updateAvailable:      return "Güncelleme Mevcut"
+        case .updateInstall:        return "Güncellemeyi Yükle…"
+        case .updateLater:          return "Sonra"
         }
     }
 }

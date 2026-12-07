@@ -23,10 +23,8 @@
 
   <br><br>
 
-  > **macOS menu bar app** · **automatic wallpaper switching** · **power state detection** · **fade transition** · **Swift** · **open source**
+  > **macOS menu bar app** · **automatic wallpaper switching** · **power state detection** · **fade transition** · **Swift**
 </div>
-
-> 🗺️ **2.0 is coming:** CPU-aware pausing and a built-in wallpaper library. See the [Roadmap](ROADMAP.md).
 
 ---
 
@@ -166,12 +164,6 @@ xcode-select --install
 5. Click **Save**
 
 From now on PowerWall handles everything automatically.
-
----
-
-## Roadmap
-
-See [ROADMAP.md](ROADMAP.md) for the 2.0 plan: CPU-load-aware protection and a built-in wallpaper library.
 
 ---
 

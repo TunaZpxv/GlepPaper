@@ -11,6 +11,10 @@ final class AppDelegate: NSObject, NSApplicationDelegate, NSMenuDelegate, Settin
     private var statusView:    PowerStatusView?   // live-update target
     private var menuIsOpen:    Bool = false
 
+    // Güncelleme
+    private var pendingUpdateVersion: String?
+    private var pendingUpdateURL:     URL?
+
     func applicationDidFinishLaunching(_ note: Notification) {
         setupMenuBar()
         power.onChange = { [weak self] pluggedIn in
@@ -18,6 +22,17 @@ final class AppDelegate: NSObject, NSApplicationDelegate, NSMenuDelegate, Settin
         }
         power.start()
         applyWallpaper(pluggedIn: power.isPluggedIn)
+
+        // Güncelleme kontrolü — arkaplanda, uygulama hazır olduktan kısa süre sonra
+        DispatchQueue.main.asyncAfter(deadline: .now() + 2.0) { [weak self] in
+            UpdateChecker.checkInBackground { [weak self] version, url in
+                guard let self else { return }
+                self.pendingUpdateVersion = version
+                self.pendingUpdateURL     = url
+                self.rebuildMenu()
+                self.showUpdateAlert(version: version, url: url)
+            }
+        }
     }
 
     // MARK: - Power change
@@ -117,6 +132,16 @@ final class AppDelegate: NSObject, NSApplicationDelegate, NSMenuDelegate, Settin
         settings.image  = sfIcon("gearshape")
         menu.addItem(settings)
 
+        // ── Güncelleme (varsa) ────────────────────────────────────
+        if let ver = pendingUpdateVersion {
+            let updateTitle = "\(L.s(.updateInstall)) (v\(ver))"
+            let updateItem = NSMenuItem(title: updateTitle,
+                                        action: #selector(openUpdateURL), keyEquivalent: "")
+            updateItem.target = self
+            updateItem.image  = sfIcon("arrow.down.circle.fill", color: .systemBlue)
+            menu.addItem(updateItem)
+        }
+
         // ── Açılışta başlat ───────────────────────────────────────
         let loginItem = NSMenuItem(title: L.s(.loginTitle),
                                    action: #selector(toggleLoginAtLaunch), keyEquivalent: "")
@@ -203,6 +228,33 @@ final class AppDelegate: NSObject, NSApplicationDelegate, NSMenuDelegate, Settin
     @objc private func quit() {
         wallWindow.hide()
         NSApp.terminate(nil)
+    }
+
+    // MARK: - Update
+
+    private func showUpdateAlert(version: String, url: URL) {
+        let alert = NSAlert()
+        alert.messageText     = L.s(.updateAvailable)
+        alert.informativeText = "v\(version) yayınlandı. Şimdi indirmek ister misiniz?"
+        alert.addButton(withTitle: L.s(.updateInstall))
+        alert.addButton(withTitle: L.s(.updateLater))
+        alert.alertStyle = .informational
+        if let img = NSImage(systemSymbolName: "arrow.down.circle.fill", accessibilityDescription: nil) {
+            alert.icon = img
+        }
+        NSApp.setActivationPolicy(.regular)
+        NSApp.activate(ignoringOtherApps: true)
+        let response = alert.runModal()
+        NSApp.setActivationPolicy(.accessory)
+        if response == .alertFirstButtonReturn {
+            NSWorkspace.shared.open(url)
+        }
+    }
+
+    @objc private func openUpdateURL() {
+        if let url = pendingUpdateURL {
+            NSWorkspace.shared.open(url)
+        }
     }
 
     func settingsDidChange() {
