@@ -20,9 +20,7 @@ $SWIFT \
   Sources/WallpaperManager.swift \
   Sources/Prefs.swift \
   Sources/Localization.swift \
-  Sources/AuthManager.swift \
   Sources/UpdateChecker.swift \
-  Sources/LoginWindow.swift \
   Sources/SettingsWindow.swift \
   Sources/OnboardingWindow.swift \
   Sources/AppDelegate.swift \
@@ -51,16 +49,6 @@ cat > "$APP/Contents/Info.plist" << 'PLIST'
     <key>LSUIElement</key><true/>
     <key>NSHighResolutionCapable</key><true/>
     <key>LSMinimumSystemVersion</key><string>14.0</string>
-    <key>CFBundleURLTypes</key>
-    <array>
-        <dict>
-            <key>CFBundleURLName</key><string>GlepPaper Auth</string>
-            <key>CFBundleURLSchemes</key>
-            <array>
-                <string>gleppaper</string>
-            </array>
-        </dict>
-    </array>
 </dict>
 </plist>
 PLIST
