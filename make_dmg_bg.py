@@ -50,7 +50,7 @@ app_path    = "/tmp/_pw_app_icon.png"
 folder_path = "/tmp/_pw_folder_icon.png"
 # Script'in bulunduğu dizindeki icns dosyasını kullan
 script_dir = os.path.dirname(os.path.abspath(__file__))
-icns_path  = os.path.join(script_dir, "PowerWall.icns")
+icns_path  = os.path.join(script_dir, "GlepPaper.icns")
 os.system(f'sips -s format png "{icns_path}" --out {app_path} -z 96 96 >/dev/null 2>&1')
 os.system(f"sips -s format png /System/Library/CoreServices/CoreTypes.bundle/Contents/Resources/ApplicationsFolderIcon.icns --out {folder_path} -z 96 96 >/dev/null 2>&1")
 

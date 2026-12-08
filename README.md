@@ -1,20 +1,17 @@
 <div align="center">
-  <img src="logo.png" width="128" alt="PowerWall — macOS wallpaper switcher" /><br><br>
+  <img src="logo.png" width="128" alt="GlepPaper — macOS wallpaper switcher" /><br><br>
 
-  <h1>PowerWall</h1>
+  <h1>GlepPaper</h1>
 
   <p><strong>Your wallpaper knows when you're plugged in.</strong><br>
   A lightweight macOS menu bar app that automatically switches your wallpaper<br>
   the instant your power state changes — with a cinematic fade transition.</p>
 
-  <a href="https://github.com/TunaZpxv/PowerWall/releases/latest">
-    <img src="https://img.shields.io/github/v/release/TunaZpxv/PowerWall?style=flat-square&color=3fb950&label=latest+release" alt="Latest Release">
+  <a href="https://github.com/TunaZpxv/GlepPaper/releases/latest">
+    <img src="https://img.shields.io/github/v/release/TunaZpxv/GlepPaper?style=flat-square&color=3fb950&label=latest+release" alt="Latest Release">
   </a>
-  <a href="https://github.com/TunaZpxv/PowerWall/stargazers">
-    <img src="https://img.shields.io/github/stars/TunaZpxv/PowerWall?style=flat-square&color=3fb950" alt="Stars">
-  </a>
-  <a href="https://github.com/TunaZpxv/PowerWall/blob/main/LICENSE">
-    <img src="https://img.shields.io/github/license/TunaZpxv/PowerWall?style=flat-square&color=3fb950" alt="MIT License">
+  <a href="https://github.com/TunaZpxv/GlepPaper/stargazers">
+    <img src="https://img.shields.io/github/stars/TunaZpxv/GlepPaper?style=flat-square&color=3fb950" alt="Stars">
   </a>
   <img src="https://img.shields.io/badge/macOS-14%2B-3fb950?style=flat-square" alt="macOS 14+">
   <img src="https://img.shields.io/badge/Swift-5-3fb950?style=flat-square&logo=swift&logoColor=white" alt="Swift 5">
@@ -32,7 +29,7 @@
 
 <div align="center">
 
-[![PowerWall Video](https://img.youtube.com/vi/EIQHC2-jHkY/hqdefault.jpg)](https://www.youtube.com/watch?v=EIQHC2-jHkY)
+[![GlepPaper Video](https://img.youtube.com/vi/EIQHC2-jHkY/hqdefault.jpg)](https://www.youtube.com/watch?v=EIQHC2-jHkY)
 
 <a href="https://www.youtube.com/@Tuna-zpxv">
   <img src="https://img.shields.io/badge/YouTube-Subscribe-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube Channel">
@@ -58,7 +55,7 @@
 
 ## What it does
 
-Set a wallpaper for **plugged in** and a separate one for **on battery**. The moment macOS sees a power state change, PowerWall fires in under 100 ms — no manual action needed. Plug in your charger and your desk wallpaper appears. Unplug and it switches back. Transitions use a smooth fade to black so the swap never feels abrupt.
+Set a wallpaper for **plugged in** and a separate one for **on battery**. The moment macOS sees a power state change, GlepPaper fires in under 100 ms — no manual action needed. Plug in your charger and your desk wallpaper appears. Unplug and it switches back. Transitions use a smooth fade to black so the swap never feels abrupt.
 
 Supports video loops (MP4/MOV), animated GIFs, and static images (PNG/JPG/HEIC/WEBP).
 
@@ -74,7 +71,7 @@ Supports video loops (MP4/MOV), animated GIFs, and static images (PNG/JPG/HEIC/W
 | 🚀 Startup time | **< 0.3 s** | From launch to menu bar ready |
 | 📦 App bundle size | **< 1 MB** | Compiled binary only |
 | 🎬 Supported formats | **7** | MP4 · MOV · GIF · PNG · JPG · HEIC · WEBP |
-| 📝 Swift source | **~800 lines** | 9 files, zero dependencies |
+| 📝 Swift source | **~800 lines** | Zero dependencies |
 | 🖥️ macOS requirement | **14 Sonoma+** | arm64 + x86_64 |
 
 ---
@@ -90,7 +87,7 @@ Power change detected
     └─ Steady Timer every 1 s (fallback)                    ← edge cases
 
 Both sources run on .common RunLoop mode
-→ fire even while the menu is open (not blocked by NSMenu's event tracking loop)
+→ fire even while the menu is open
 ```
 
 ---
@@ -101,6 +98,7 @@ Both sources run on .common RunLoop mode
 - **Any media** — video (MP4/MOV loop), animated GIF, static image (PNG/JPG/HEIC/WEBP)
 - **Cinematic fade** — full-screen overlay fades to black and back in both directions
 - **Three battery modes** — same as plugged-in · macOS default wallpaper · custom file
+- **Auto-update** — checks for new releases on startup, notifies you in-app
 - **Launch at login** — single toggle, no manual plist editing
 - **Zero footprint** — no Dock icon, no background agents, pure menu bar
 - **Lock screen aware** — pauses video on screen lock, resumes on unlock
@@ -112,7 +110,7 @@ Both sources run on .common RunLoop mode
 
 ## Privacy
 
-PowerWall makes no network connections and collects no data. Everything runs locally on your Mac.
+GlepPaper makes no network connections except to check for updates from GitHub. No data is collected. Everything runs locally on your Mac.
 
 ---
 
@@ -120,34 +118,15 @@ PowerWall makes no network connections and collects no data. Everything runs loc
 
 ### Download (recommended)
 
-1. Go to [Releases](https://github.com/TunaZpxv/PowerWall/releases/latest)
-2. Download `PowerWall.app.zip`
-3. Unzip and move to `/Applications`
+1. Go to [Releases](https://github.com/TunaZpxv/GlepPaper/releases/latest)
+2. Download `GlepPaper-1.0.dmg`
+3. Open the DMG and drag GlepPaper to Applications
 4. Right-click → Open (first launch only, to bypass Gatekeeper)
 
-**Verify the download**
-
-- SHA-256: `f84ff7e7605e6265b895349fbbeb4b7616116d359fec5da7118eee5ea3c57100`
-
-To check the hash yourself:
+### Verify the download
 
 ```bash
-shasum -a 256 PowerWall.app.zip
-```
-
-### Build from source
-
-```bash
-git clone https://github.com/TunaZpxv/PowerWall.git
-cd PowerWall
-./build.sh
-open build/PowerWall.app
-```
-
-**Requires:** Xcode command line tools
-
-```bash
-xcode-select --install
+shasum -a 256 GlepPaper-1.0.dmg
 ```
 
 ---
@@ -160,13 +139,13 @@ xcode-select --install
 4. Set the **Battery** mode — same file, macOS default, or a different file
 5. Click **Save**
 
-From now on PowerWall handles everything automatically.
+From now on GlepPaper handles everything automatically.
 
 ---
 
 ## Support
 
-If PowerWall saves you a little joy every day ☕
+If GlepPaper saves you a little joy every day ☕
 
 <a href="https://buymeacoffee.com/tunazpxv">
   <img src="https://img.shields.io/badge/Buy%20me%20a%20coffee-%E2%98%95-FFDD00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black" alt="Buy Me A Coffee">
@@ -187,20 +166,8 @@ If PowerWall saves you a little joy every day ☕
 
 ---
 
-## Contributing
-
-Pull requests are welcome. For major changes please open an issue first to discuss what you'd like to change.
-
----
-
-## License
-
-MIT — see [LICENSE](LICENSE).
-
----
-
 <div align="center">
   Made with ♥ by <a href="https://github.com/TunaZpxv">TunaZpxv</a>
   <br><br>
-  <sub>macOS wallpaper switcher · menu bar utility · power state detection · Swift · open source</sub>
+  <sub>macOS wallpaper switcher · menu bar utility · power state detection · Swift</sub>
 </div>
