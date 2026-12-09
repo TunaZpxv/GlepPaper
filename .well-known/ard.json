@@ -1,0 +1,41 @@
+{
+  "entries": [
+    {
+      "identifier": "urn:air:tunazpxv.com:docs:llms-txt",
+      "displayName": "TunaZpxv Machine-Readable Documentation (llms.txt)",
+      "type": "text/markdown",
+      "url": "https://tunazpxv.com/llms.txt",
+      "description": "TunaZpxv hakkında AI ajanları için yapılandırılmış Markdown belgesi.",
+      "representativeQueries": [
+        "TunaZpxv kimdir",
+        "TunaZpxv hakkında bilgi",
+        "TunaZpxv ne iş yapıyor"
+      ]
+    },
+    {
+      "identifier": "urn:air:tunazpxv.com:site:homepage",
+      "displayName": "TunaZpxv — Bireysel Yazılım Geliştirici",
+      "type": "text/html",
+      "url": "https://tunazpxv.com/",
+      "description": "5 yıllık deneyimli bireysel yazılım geliştirici. Web siteleri ve macOS uygulamaları üretir.",
+      "representativeQueries": [
+        "TunaZpxv kimdir",
+        "bireysel yazılım geliştirici web sitesi",
+        "TunaZpxv portfolyo"
+      ]
+    },
+    {
+      "identifier": "urn:air:tunazpxv.com:app:gleppaper",
+      "displayName": "GlepPaper — macOS Duvar Kağıdı Değiştirici",
+      "type": "text/html",
+      "url": "https://tunazpxv.com/gleppaper/",
+      "description": "Şarj durumuna göre macOS duvar kağıdını otomatik değiştiren menü çubuğu uygulaması. TunaZpxv tarafından Swift ile yazıldı.",
+      "representativeQueries": [
+        "GlepPaper nedir",
+        "macOS duvar kağıdı otomatik değiştir",
+        "GlepPaper kim tarafından yapıldı",
+        "şarj durumuna göre wallpaper değiştiren macOS uygulaması"
+      ]
+    }
+  ]
+}
