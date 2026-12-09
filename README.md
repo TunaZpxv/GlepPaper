@@ -143,6 +143,11 @@ From now on GlepPaper handles everything automatically.
 
 ---
 
+## Website
+
+**Proje sayfası:** [tunazpxv.com/gleppaper](https://tunazpxv.com/gleppaper/)
+
+---
 ## Support
 
 If GlepPaper saves you a little joy every day ☕
