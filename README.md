@@ -145,7 +145,7 @@ From now on GlepPaper handles everything automatically.
 
 ## Website
 
-**Project page:** [![tunazpxv.com/gleppaper](https://tunazpxv.com/assets/favicon-32.png)](https://tunazpxv.com/gleppaper/) [tunazpxv.com/gleppaper](https://tunazpxv.com/gleppaper/)
+**Project page:** [tunazpxv.com/gleppaper](https://tunazpxv.com/gleppaper/)
 
 ---
 ## Support
