@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="logo.png" width="128" alt="GlepPaper — macOS wallpaper switcher" /><br><br>
+  <img src="assets/logo.png" width="128" alt="GlepPaper — macOS wallpaper switcher" /><br><br>
 
   <h1>GlepPaper</h1>
 
