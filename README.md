@@ -158,7 +158,7 @@ If GlepPaper saves you a little joy every day ☕
 <div align="center">
   <table>
     <tr>
-      <td><a href="mailto:tunazpxv@gmail.com"><img src="assets/contact-icon.jpg" width="28" height="28" alt="Contact"></a></td>
+      <td><a href="mailto:tunazpxv@gmail.com"><img src="mail-logo.png" width="28" height="28" alt="Contact"></a></td>
       <td><b>tunazpxv@gmail.com</b></td>
     </tr>
   </table>
