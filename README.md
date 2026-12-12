@@ -103,7 +103,7 @@ Both sources run on .common RunLoop mode
 - **Desktop & Notch Clock Widget** — frosted HUD clock with 6 screen presets, Notch mode, and Custom Drag & Save positioning
 - **Compact Vertical Settings UI** — sleek translucent macOS preference window (`TR`, `EN`, `DE`, `ES`, `FR`)
 - **Three Battery Modes** — same as plugged-in · macOS default wallpaper · custom file
-- **7-Day Free Pro Trial** — starter plan is free forever for photo wallpapers; Pro unlocks live videos, Metal effects, Notch controls, music aura, snowfall, and desktop clock via [gleppaper.tunazpxv.com](https://gleppaper.tunazpxv.com/)
+- **3-Day Free Pro Trial** — starter plan is free forever for photo wallpapers; Pro unlocks live videos, Metal effects, Notch controls, music aura, snowfall, and desktop clock via [gleppaper.tunazpxv.com](https://gleppaper.tunazpxv.com/)
 
 > 💡 **Battery tip:** a static image in battery mode saves the most power.
 
