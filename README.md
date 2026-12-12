@@ -29,7 +29,7 @@
 
 <div align="center">
 
-[![GlepPaper 2.0 Demo](https://img.youtube.com/vi/ypJO99uISpc/hqdefault.jpg)](https://youtu.be/ypJO99uISpc)
+[![GlepPaper 2.0 Demo](https://img.youtube.com/vi/3GHzjXFObVI/maxresdefault.jpg)](https://youtu.be/3GHzjXFObVI)
 
 <a href="https://www.youtube.com/@Tuna-zpxv">
   <img src="https://img.shields.io/badge/YouTube-Subscribe-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube Channel">
@@ -42,13 +42,15 @@
 ## Screenshots
 
 <div align="center">
-  <img src="assets/settings.png" width="380" alt="Settings — configure wallpapers for each power state" />
+  <img src="assets/dinamik-ada.png" width="380" alt="AMOLED Dynamic Island — always-visible clock, battery, and tactile media controls" />
   &nbsp;
-  <img src="assets/menu-on.png"  width="220" alt="Menu — Plugged In state" />
+  <img src="assets/menu-bar.png" width="250" alt="Menu Bar — instant one-click pause and quick controls" />
+  <br><br>
+  <img src="assets/saat-widget.png" width="260" alt="Desktop Clock & Battery Widget" />
   &nbsp;
-  <img src="assets/menu-off.png" width="220" alt="Menu — On Battery state" />
+  <img src="assets/dmg-kurulum.png" width="370" alt="Retina DMG Installer — 30-second drag & drop setup" />
   <br>
-  <sub>Settings window · Menu when plugged in · Menu on battery</sub>
+  <sub>AMOLED Dynamic Island · Menu Bar Control · Desktop Clock Widget · Retina DMG Installer</sub>
 </div>
 
 ---
@@ -109,9 +111,9 @@ Both sources run on .common RunLoop mode
 
 ---
 
-## Privacy & Account Sync
+## Privacy & Security Architecture
 
-GlepPaper connects only to [gleppaper.tunazpxv.com](https://gleppaper.tunazpxv.com/) to sign in / sync your Pro entitlement and GitHub Releases for app updates. Everything else—power events, wallpapers, shaders, and media aura—runs locally on your Mac.
+GlepPaper connects only to [gleppaper.tunazpxv.com](https://gleppaper.tunazpxv.com/) over TLS 1.3 to sign in / sync your Pro entitlement and GitHub Releases for app updates. All wallpapers, Metal shaders, audio analysis, and Dynamic Island controls run 100% locally on your Mac — your media never leaves your device. Release binaries are compiled with build-time symbol stripping, encrypted runtime strings, and anti-tamper hardening.
 
 ---
 
