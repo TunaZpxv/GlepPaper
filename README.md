@@ -29,7 +29,7 @@
 
 <div align="center">
 
-[![GlepPaper 2.0 Demo](https://img.youtube.com/vi/3GHzjXFObVI/maxresdefault.jpg)](https://youtu.be/3GHzjXFObVI)
+[![GlepPaper 2.0 Demo](https://img.youtube.com/vi/98H_ZrTQCB4/maxresdefault.jpg)](https://youtu.be/98H_ZrTQCB4)
 
 <a href="https://www.youtube.com/@Tuna-zpxv">
   <img src="https://img.shields.io/badge/YouTube-Subscribe-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube Channel">
