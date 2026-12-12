@@ -20,7 +20,7 @@
 
   <br><br>
 
-  > **macOS menu bar app** · **120Hz Metal GPU shaders** · **studio spatial audio** · **MacBook Notch island** · **music-reactive aura** · **Swift**
+  > **macOS 14+ & Windows 10/11** · **120Hz GPU shaders** · **studio spatial audio** · **beat-reactive Ambilight & Dock Halo** · **hover Dynamic Island** · **shared Pro account**
 </div>
 
 ---
@@ -117,18 +117,14 @@ GlepPaper connects only to [gleppaper.tunazpxv.com](https://gleppaper.tunazpxv.c
 
 ## Installation
 
-### Download (recommended)
+### macOS (Apple Silicon, macOS 14+)
+1. Go to [Releases (v2.0)](https://github.com/TunaZpxv/GlepPaper/releases/latest) and download **`GlepPaper-2.0.dmg`**
+2. Open the Retina installer and drag **GlepPaper** to **Applications**
+3. **First launch (Gatekeeper):** Double-click GlepPaper → if macOS says *"Not Opened"*, click **Done / OK** → open **System Settings → Privacy & Security** → click **Open Anyway** (only needed once)
 
-1. Go to [Releases (v2.0)](https://github.com/TunaZpxv/GlepPaper/releases/latest)
-2. Download `GlepPaper-2.0.dmg`
-3. Open the crisp Retina installer and drag **GlepPaper** to **Applications**
-4. Right-click → **Open** on first launch if Gatekeeper asks, then sign in from the menu bar leaf icon
-
-### Verify the download
-
-```bash
-shasum -a 256 GlepPaper-2.0.dmg
-```
+### Windows 10 / 11 (64-bit, Desktop PC & Laptop)
+1. Go to [Releases (v2.0)](https://github.com/TunaZpxv/GlepPaper/releases/latest) and download **`GlepPaper-2.0-Windows.exe`**
+2. Double-click to run — standalone single-file app with Tray icon, shared Pro login, WASAPI beat-reactive Ambilight + Taskbar Halo, laptop charger switching, fullscreen game video pause, and automatic GitHub updates.
 
 ---
 
